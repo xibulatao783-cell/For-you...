@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para kay Sia 💖</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background-color: #A2D2FF; /* Baby Blue */
+            font-family: 'Arial', sans-serif;
+            overflow: hidden;
+            flex-direction: column;
+        }
+
+        .heart-container {
+            position: relative;
+            width: 380px;
+            height: 380px;
+            animation: pulse 1.5s ease-in-out infinite;
+        }
+
+        .text-heart {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            color: white;
+            font-size: 8px;
+            line-height: 10px;
+            text-align: center;
+            word-wrap: break-word;
+            clip-path: path('M190 360 C190 360 20 260 20 120 A70 70 0 0 1 175 120 A70 70 0 0 1 360 120 C360 260 190 360 190 360 Z');
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+
+        /* Spotify Button */
+        .spotify-btn {
+            margin-top: 30px;
+            padding: 15px 35px;
+            background-color: #1DB954; /* Spotify Green */
+            color: white;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: bold;
+            font-size: 16px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+            transition: 0.3s;
+            z-index: 10;
+        }
+
+        .spotify-btn:hover {
+            transform: scale(1.1);
+            background-color: #1ed760;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="heart-container">
+        <div class="text-heart" id="love-text"></div>
+    </div>
+
+    <!-- Eto yung "Magic Link" na mag-o-open ng App at mag-autoplay -->
+    <a href="spotify:track:1v8Isz886S6VvIDY76U6S0" 
+       class="spotify-btn">
+        Listen to Snow On The Beach 🎶
+    </a>
+
+    <script>
+        const textElement = document.getElementById('love-text');
+        const message = "I Love You Sia ";
+        textElement.innerText = message.repeat(3000);
+    </script>
+
+</body>
+</html>
